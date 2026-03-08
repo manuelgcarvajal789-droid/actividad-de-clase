@@ -61,4 +61,8 @@ class Cliente : Persona{
 		cout<<"Telefono:"<<telefono<<endl;
 		cout<<"Fecha Nacimiento:"<<fecha_nacimiento<<endl;
 	}
+	void agregar(){
+		cout<<"Se agrego al cliente"<<endl;
+		
+	}
 };
