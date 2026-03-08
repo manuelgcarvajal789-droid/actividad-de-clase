@@ -65,4 +65,20 @@ class Cliente : Persona{
 		cout<<"Se agrego al cliente"<<endl;
 		
 	}
+	
+	void actualizar(){
+		cout<<"Se actualizo cliente"<<endl;
+		
+	}
+	
+	void borrar(){
+		cout<<"Se se borro al cliente"<<endl;
+		
+	}
+	
+	
+	
+	
+	
+	
 };
